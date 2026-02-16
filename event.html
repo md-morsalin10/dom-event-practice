@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Event</title>
+</head>
+
+<body>
+    <h1 id="page-title">Change The Title</h1>
+    <button id="btn-title">Update Title</button>
+
+    <h1 id="user-info">No user</h1>
+    <button id="btn-login">Login</button>
+    <br>
+    <br>
+
+    <p id="user-p">No name</p>
+    <input id="input-name" type="text" placeholder="Enter your Name">
+    <button id="btn-submit">Submit</button>
+    <br>
+    <br>
+    <h1 id="fav-player-title">What's Your Favorite Footballer ? </h1>
+    <input id="input-fav-player" type="text" placeholder="Your Favorite player Name">
+    <button id="btn-set">Set</button>
+
+    <script>
+        document.getElementById('btn-set')
+            .addEventListener('click', function () {
+                // console.log("clicked")
+                const inputFavPlayer = document.getElementById('input-fav-player');
+                const favName = inputFavPlayer.value;
+                // console.log(favName)
+
+                const favPlayerTitle = document.getElementById('fav-player-title');
+                favPlayerTitle.innerText = favName;
+
+
+            })
+    </script>
+    <script src="js/handler.js"></script>
+</body>
+
+</html>

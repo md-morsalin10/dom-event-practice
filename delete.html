@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>delete info</title>
+</head>
+<body>
+    <h1 id="my-title">My personal info Delete</h1>
+    <input type="text" name="" id="text-input" placeholder="type delete">
+    <button id="btn-delete" disabled>Delete</button>
+
+    <script>
+        document.getElementById('text-input').addEventListener('keyup', function(event){
+            // console.log('typing')
+            const myTitle = document.getElementById('my-title');
+            const typeValue = event.target.value;
+            const btnDelete = document.getElementById('btn-delete');
+            // console.log(typeValue)
+            if(typeValue==='delete'){
+                console.log('delete typed')
+                btnDelete.removeAttribute('disabled')
+                myTitle.innerText = typeValue
+
+            }
+            else{
+                console.log('something else')
+                btnDelete.setAttribute('disabled', true)
+                myTitle.innerText = 'My personal info Delete'
+            }
+        })
+    </script>
+</body>
+</html>

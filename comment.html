@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>comment</title>
+    <style>
+        .comment {
+            border: 2px solid purple;
+            background-color: lightpink;
+            margin: 10px;
+            padding: 20px;
+            border-radius: 10px;
+        }
+
+        .comment:hover {
+            background-color: lightgreen;
+        }
+    </style>
+</head>
+
+<body>
+    <h1>My Awesome Comments Box It's Here</h1>
+    <section>
+        <h1>All comments here </h1>
+        <div id="comment-container">
+            <p class="comment">Lorem ipsum dolor, sit amet consectetur adipisicing elit. Quam modi reiciendis enim
+                magnam sed, dicta unde porro tempora dolorum obcaecati cumque incidunt praesentium tenetur? Et, nostrum.
+                Consequatur debitis, maxime consequuntur voluptatibus iste autem vitae voluptatem aliquid nesciunt quas
+                reiciendis. Amet?</p>
+
+            <p class="comment">Lorem ipsum dolor, sit amet consectetur adipisicing elit. Quam modi reiciendis enim
+                magnam sed, dicta unde porro tempora dolorum obcaecati cumque incidunt praesentium tenetur? Et, nostrum.
+                Consequatur debitis, maxime consequuntur voluptatibus iste autem vitae voluptatem aliquid nesciunt quas
+                reiciendis. Amet?</p>
+
+            <p class="comment">Lorem ipsum dolor, sit amet consectetur adipisicing elit. Quam modi reiciendis enim
+                magnam sed, dicta unde porro tempora dolorum obcaecati cumque incidunt praesentium tenetur? Et, nostrum.
+                Consequatur debitis, maxime consequuntur voluptatibus iste autem vitae voluptatem aliquid nesciunt quas
+                reiciendis. Amet?</p>
+        </div>
+        <textarea name="" id="text-area-input" cols="80" rows="8"></textarea><br>
+        <button id="btn-comment">Post Comments</button>
+    </section>
+    <script>
+        document.getElementById('btn-comment')
+            .addEventListener('click', function () {
+                // console.log('clicked')
+
+                const textAreaInput = document.getElementById('text-area-input');
+                const newComment = textAreaInput.value;
+                // console.log(newComment)
+
+                const commentContainer = document.getElementById('comment-container');
+                const newP = document.createElement('p');
+                newP.classList.add('comment')
+                newP.innerText = newComment;
+
+                commentContainer.appendChild(newP)
+                textAreaInput.value = '';
+            })
+    </script>
+</body>
+
+</html>
